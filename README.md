@@ -6,6 +6,8 @@
   <em>Kubernetes-native Agent Platform for Teams and Enterprise</em>
 </p>
 
+> **Archived**: This repository has been archived and is no longer maintained. No further features, bug fixes, or releases are planned. The last release is v0.1.9. Existing code and releases remain available under the MIT License.
+
 <p align="center">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
   <a href="https://goreportcard.com/report/github.com/kubeopencode/kubeopencode"><img src="https://goreportcard.com/badge/github.com/kubeopencode/kubeopencode" alt="Go Report Card"></a>
@@ -94,7 +96,7 @@ kubeoc agent attach my-agent -n kubeopencode-system  # Attach to an agent
 
 ### Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+This repository is archived and no longer accepts contributions. Historical guidelines remain in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### License
 

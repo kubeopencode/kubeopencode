@@ -1,5 +1,7 @@
 # KubeOpenCode Helm Chart
 
+> **Archived**: KubeOpenCode has been archived and is no longer maintained. This chart is provided as-is. No further releases are planned. The last release is v0.1.9.
+
 This Helm chart deploys KubeOpenCode, a Kubernetes-native system for executing AI-powered tasks.
 
 ## Prerequisites

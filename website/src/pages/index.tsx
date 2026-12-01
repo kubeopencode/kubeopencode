@@ -64,12 +64,12 @@ function StarIcon({size = 16}: {size?: number}): ReactNode {
   );
 }
 
-// Section 1: Alpha Banner
-function AlphaBanner(): ReactNode {
+// Section 1: Archive notice
+function ArchiveBanner(): ReactNode {
   return (
-    <div className={styles.alphaBanner}>
+    <div className={styles.archiveBanner}>
       <div className="container">
-        This project is in <strong>early alpha</strong> (v0.1.x). Not recommended for production use. API may change without backward compatibility.
+        This project has been <strong>archived</strong> and is no longer maintained. The last release is v0.1.9. No further features, bug fixes, or releases are planned.
       </div>
     </div>
   );
@@ -391,9 +391,9 @@ const faqItems: FaqItem[] = [
       'KubeOpenCode itself is free and open-source (Apache 2.0). You pay for your own infrastructure (Kubernetes cluster) and any AI model API keys you choose to use.',
   },
   {
-    question: 'Can I use it in production?',
+    question: 'Is this project still maintained?',
     answer:
-      'KubeOpenCode is currently in early alpha (v0.1.x). The API may change without backward compatibility. We recommend using it for development, testing, and evaluation while we work toward a stable release.',
+      'No. This repository has been archived and is no longer maintained. The last release is v0.1.9. No further features, bug fixes, or releases are planned.',
   },
 ];
 
@@ -475,7 +475,7 @@ export default function Home(): ReactNode {
     <Layout
       title="Kubernetes-native Agent Platform for Teams and Enterprise"
       description="Run AI agents on Kubernetes. Built on OpenCode, designed for teams and enterprise.">
-      <AlphaBanner />
+      <ArchiveBanner />
       <HeroSection />
       <main>
         <DemoSection />

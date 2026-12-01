@@ -64,6 +64,14 @@ const config: Config = {
 
   themeConfig: {
     image: 'img/logo.png',
+    announcementBar: {
+      id: 'archived',
+      content:
+        'This project has been archived and is no longer maintained. The last release is v0.1.9.',
+      backgroundColor: '#3d3d3d',
+      textColor: '#ffffff',
+      isCloseable: false,
+    },
     colorMode: {
       respectPrefersColorScheme: true,
     },

@@ -6,8 +6,8 @@ description: Install KubeOpenCode and run your first AI task
 
 # Getting Started
 
-:::caution Alpha Project
-KubeOpenCode is in **early alpha** (v0.1.x). It is **not recommended for production use**. The API (`v1alpha1`) may introduce breaking changes between releases — backward compatibility is not guaranteed at this stage. We welcome contributions and feedback!
+:::caution Archived
+This project has been **archived** and is **no longer maintained**. No further releases, bug fixes, or features are planned. The last release is v0.1.9. The instructions below are kept for historical reference.
 :::
 
 This guide covers installing KubeOpenCode on a Kubernetes cluster and running your first AI task. The default setup uses the free `opencode/big-pickle` model — **no API key required**.
