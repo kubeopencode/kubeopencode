@@ -382,10 +382,11 @@ Three-tier strategy: unit (`make test`), integration (`make integration-test`, u
 
 ## Project Status
 
-- **Version**: v0.1.9
-- **API Stability**: v1alpha1 (subject to change)
+- **Status**: Archived. This repository is no longer maintained. No further features, bug fixes, or releases are planned.
+- **Version**: v0.1.9 (final)
+- **API Stability**: v1alpha1
 - **License**: MIT License
 
 ---
 
-**Last Updated**: 2026-06-07
+**Last Updated**: 2026-12-01

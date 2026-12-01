@@ -1,6 +1,8 @@
 # Contributing to KubeOpenCode
 
-We welcome contributions! This document provides guidelines for contributing to KubeOpenCode.
+> **Archived**: KubeOpenCode has been archived and is no longer maintained. Issues and pull requests will not be reviewed, and no further releases are planned. The guidelines below are kept for historical reference.
+
+This document describes how contributions were made while the project was active.
 
 ## Getting Started
 
